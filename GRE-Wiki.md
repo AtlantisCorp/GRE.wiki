@@ -1,1 +1,1 @@
-GRE is a rendering engine powered with Resource's like holding, C++11 multithreading and a custom Definition system. 
+GRE is a rendering engine powered with Resource's like holding, C++11 multithreading and a custom Definition system.
